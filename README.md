@@ -1,54 +1,66 @@
-# HistogramAnalysisPT
+# Scrolled to Distraction
+### Reels & Shorts Consumption vs. Attention Span — 12,000-User Dataset
 
-## Demo
-
-[Watch the demo video](https://drive.google.com/file/d/FILE_ID/view?usp=sharing)
-
-## Methods
-
-| # | Method | Approach | Best For |
-|---|---|---|---|
-| 1 | **Welch Method** | Smooth ensemble avg → detect l\* | Finding warm-up cutoff |
-| 2 | **Replication-Deletion** | Multiple runs, delete warm-up fraction | Comparing designs |
-| 3 | **Batch Means** | Single long run divided into k batches | Single system analysis |
+Exploratory histogram analysis of how short-form video consumption relates to attention span, focus, and task completion across TikTok, Instagram Reels, and YouTube Shorts.
 
 ---
 
-## Results
+## Demo
 
-All three methods converge on a steady-state queue length near **≈ 12 customers**.
+> [Explanation Video](https://drive.google.com/file/d/FILE_ID/view?usp=sharing)
 
-| Method | Mean | 95% CI |
-|---|---|---|
-| Welch Method | 12.23 | — *(diagnostic only)* |
-| Replication-Deletion | 11.71 | [11.00, 12.43] |
-| Batch Means | 11.77 | [10.63, 12.91] |
+---
 
-## Output Charts
+## Preview
 
-| Image | Description |
-|-------|-------------|
-| ![Welch Method](welch_method.png) | Ensemble average + W(t) smoother, warm-up cutoff l* = 66 |
-| ![Replication Deletion](replication_deletion.png) | Per-replication means and 95% CI |
-| ![Batch Means](batch_means.png) | Batch divisions, batch means, and 95% CI |
-| ![Comparison Table](comparison_table.png) | Side-by-side method comparison |
+![Histogram Dashboard](histogram_reels_dataset.png)
+
+---
+
+## Charts
+
+| Plot | What it Visualizes |
+|---|---|
+| **Top Left** (wide) | Attention span score by platform — TikTok, Instagram Reels, YouTube Shorts overlaid |
+| **Top Right** | Distribution of daily reels watch time (hours per day) |
+| **Bottom Left** | Attention span score grouped by stress level — Low / Medium / High |
+| **Bottom Center** | Focus level distribution across all users (scale 1–10) |
+| **Bottom Right** | Task completion rate distribution (%) |
+
+---
+
+## Dataset at a Glance
+
+| Stat | Value |
+|---|---|
+| Total users | 12,000 |
+| Age range | 15–44 yrs |
+| Platforms | TikTok · Instagram Reels · YouTube Shorts |
+| Platform split | ~4,000 per platform |
+| Stress levels | Low · Medium · High (evenly distributed) |
+| Mean attention span score | 5.5 / 10 |
+| Mean focus level | 5.5 / 10 |
+| Mean task completion rate | 70.1% |
+| Mean daily watch time | ~3h |
+
+---
 
 ## Setup
 
 ```bash
-git clone https://github.com/your-username/steady-in-the-noise.git
-cd steady-in-the-noise
-pip install numpy matplotlib scipy
-python simulation_output_analysis.py
+git clone https://github.com/your-username/scrolled-to-distraction.git
+cd scrolled-to-distraction
+pip install pandas matplotlib numpy
+python histogram_reels_dataset.py
 ```
+
+> Requires `reels_attention_span_dataset_12000.csv` in the same directory.
 
 ---
 
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![NumPy](https://img.shields.io/badge/NumPy-numerical-lightblue?logo=numpy)
+![Pandas](https://img.shields.io/badge/Pandas-data-lightblue?logo=pandas)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-visualization-orange)
-![SciPy](https://img.shields.io/badge/SciPy-statistics-green?logo=scipy)
-
----
+![NumPy](https://img.shields.io/badge/NumPy-numerical-blue?logo=numpy)

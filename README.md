@@ -48,8 +48,7 @@ Exploratory histogram analysis of how short-form video consumption relates to at
 ## Setup
 
 ```bash
-git clone https://github.com/your-username/scrolled-to-distraction.git
-cd scrolled-to-distraction
+git clone https://github.com/saintpeas/HistogramAnalysisPT.git
 pip install pandas matplotlib numpy
 python histogram_reels_dataset.py
 ```

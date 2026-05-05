@@ -29,7 +29,7 @@ All three methods converge on a steady-state queue length near **≈ 12 customer
 |---|---|
 | `welch_method.png` | Ensemble average + W(t) smoother, warm-up cutoff l\* = 66 |
 | `replication_deletion.png` | Per-replication means and 95% CI |
-| (batch_means.png) | Batch divisions, batch means, and 95% CI |
+| ![Batch Means](batch_means.png) | Batch divisions, batch means, and 95% CI |
 | `comparison_table.png` | Side-by-side method comparison |
 
 ## Setup
